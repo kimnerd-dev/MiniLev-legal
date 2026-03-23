@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MiniLev 개인정보처리방침</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; line-height: 1.8; color: #333; background: #fafafa; }
+        h1 { color: #1a1a1a; border-bottom: 2px solid #333; padding-bottom: 10px; }
+        h2 { color: #2a2a2a; margin-top: 30px; }
+        h3 { color: #3a3a3a; margin-top: 20px; }
+        table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+        th, td { border: 1px solid #ddd; padding: 10px; text-align: left; }
+        th { background: #f5f5f5; }
+        hr { border: none; border-top: 1px solid #eee; margin: 30px 0; }
+        .date { color: #666; font-size: 14px; }
+    </style>
+</head>
+<body>
+
+<h1>MiniLev 개인정보처리방침</h1>
+<p class="date"><strong>시행일:</strong> 2026년 3월 23일 | <strong>최종 수정일:</strong> 2026년 3월 23일</p>
+
+<p>MiniLev(이하 "앱")는 「개인정보 보호법」 제30조에 따라 이용자의 개인정보를 보호하고 이와 관련한 고충을 신속하고 원활하게 처리할 수 있도록 다음과 같이 개인정보처리방침을 수립·공개합니다.</p>
+
+<hr>
+
+<h2>제1조 (개인정보의 처리 목적)</h2>
+<p>MiniLev는 다음의 목적을 위하여 개인정보를 처리합니다.</p>
+<table>
+    <tr><th>목적</th><th>처리하는 개인정보</th></tr>
+    <tr><td>서비스 제공</td><td>타이머 기록, 감정 기록, 일기, 메모</td></tr>
+    <tr><td>Notion 연동</td><td>Notion API 토큰 (기기 내 저장)</td></tr>
+    <tr><td>캐릭터 서비스</td><td>캐릭터 외형 데이터, 게임 재화</td></tr>
+    <tr><td>광고 제공</td><td>광고 식별자 (Google AdMob)</td></tr>
+    <tr><td>오류 분석</td><td>앱 오류 로그 (Sentry)</td></tr>
+</table>
+
+<hr>
+
+<h2>제2조 (처리하는 개인정보의 항목)</h2>
+
+<h3>2.1 서비스 이용 시 수집 항목</h3>
+<table>
+    <tr><th>구분</th><th>항목</th><th>저장 위치</th></tr>
+    <tr><td>Notion 연동</td><td>API 토큰</td><td>기기 내 암호화 저장 (서버 전송 안 함)</td></tr>
+    <tr><td>타이머</td><td>집중 시간 기록</td><td>사용자의 Notion DB + 기기 내 로컬</td></tr>
+    <tr><td>감정/일기/메모</td><td>감정 점수, 일기 내용, 메모 내용</td><td>사용자의 Notion DB</td></tr>
+    <tr><td>캐릭터</td><td>외형 데이터, 골드, 다이아</td><td>기기 내 로컬 저장</td></tr>
+</table>
+
+<h3>2.2 자동 수집 항목</h3>
+<table>
+    <tr><th>항목</th><th>목적</th><th>수집 주체</th></tr>
+    <tr><td>광고 식별자</td><td>맞춤 광고 제공</td><td>Google AdMob</td></tr>
+    <tr><td>앱 오류 로그</td><td>서비스 개선 및 오류 분석</td><td>Sentry</td></tr>
+</table>
+
+<hr>
+
+<h2>제3조 (제3자 서비스 연동)</h2>
+
+<h3>3.1 Notion 연동</h3>
+<table>
+    <tr><th>항목</th><th>내용</th></tr>
+    <tr><td>연동 서비스</td><td>Notion</td></tr>
+    <tr><td>연동 방식</td><td>이용자가 직접 입력한 API 토큰 사용</td></tr>
+    <tr><td>토큰 저장 위치</td><td>이용자 기기 내 암호화 저장 (서버 전송 안 함)</td></tr>
+    <tr><td>데이터 저장</td><td><strong>MiniLev 서버에 저장되지 않음</strong> (사용자의 Notion에 직접 저장)</td></tr>
+</table>
+
+<h3>3.2 광고 서비스</h3>
+<table>
+    <tr><th>항목</th><th>내용</th></tr>
+    <tr><td>광고 서비스</td><td>Google AdMob</td></tr>
+    <tr><td>광고 유형</td><td>보상형 광고 (사용자 선택 시 시청)</td></tr>
+    <tr><td>수집 정보</td><td>광고 식별자, 기기 정보</td></tr>
+    <tr><td>목적</td><td>맞춤 광고 제공 및 광고 성과 측정</td></tr>
+</table>
+<p>※ iOS에서는 App Tracking Transparency(ATT)에 따라 추적 동의를 요청합니다.</p>
+
+<h3>3.3 오류 모니터링</h3>
+<table>
+    <tr><th>항목</th><th>내용</th></tr>
+    <tr><td>서비스</td><td>Sentry</td></tr>
+    <tr><td>수집 정보</td><td>앱 오류 로그, 기기 정보, OS 버전</td></tr>
+    <tr><td>목적</td><td>앱 안정성 개선 및 오류 분석</td></tr>
+    <tr><td>이전 국가</td><td>미국</td></tr>
+</table>
+
+<hr>
+
+<h2>제4조 (개인정보의 처리 및 보유 기간)</h2>
+<table>
+    <tr><th>구분</th><th>보유 기간</th><th>비고</th></tr>
+    <tr><td>Notion API 토큰</td><td>연결 해제 또는 앱 삭제 시</td><td>기기 내 저장</td></tr>
+    <tr><td>캐릭터 데이터</td><td>계정 삭제 또는 앱 삭제 시</td><td>기기 내 저장</td></tr>
+    <tr><td>타이머 기록</td><td>계정 삭제 또는 앱 삭제 시</td><td>기기 내 저장</td></tr>
+    <tr><td>감정/일기/메모</td><td>사용자의 Notion에 저장</td><td>앱에서 관리하지 않음</td></tr>
+</table>
+<p>※ MiniLev는 자체 서버를 운영하지 않으며, 모든 데이터는 사용자의 기기 또는 사용자의 Notion에 저장됩니다.</p>
+
+<hr>
+
+<h2>제5조 (개인정보의 제3자 제공)</h2>
+<p>MiniLev는 이용자의 개인정보를 제3자에게 제공하지 않습니다.</p>
+<p>단, 다음의 경우에는 예외로 합니다:</p>
+<ul>
+    <li>이용자가 사전에 동의한 경우</li>
+    <li>법령의 규정에 의거하거나, 수사 목적으로 법령에 정해진 절차와 방법에 따라 수사기관의 요구가 있는 경우</li>
+</ul>
+
+<hr>
+
+<h2>제6조 (개인정보의 국외 이전)</h2>
+<table>
+    <tr><th>항목</th><th>내용</th></tr>
+    <tr><td>이전받는 자</td><td>Functional Software, Inc. (Sentry)</td></tr>
+    <tr><td>이전되는 국가</td><td>미국</td></tr>
+    <tr><td>이전 항목</td><td>앱 오류 로그, 기기 정보</td></tr>
+    <tr><td>이전 목적</td><td>오류 모니터링 및 서비스 개선</td></tr>
+    <tr><td>보유 기간</td><td>오류 분석 완료 시까지</td></tr>
+</table>
+
+<hr>
+
+<h2>제7조 (개인정보의 파기 절차 및 방법)</h2>
+<p>앱 내 "계정 삭제" 기능을 통해 모든 로컬 데이터를 즉시 파기할 수 있습니다.</p>
+<table>
+    <tr><th>저장 형태</th><th>파기 방법</th></tr>
+    <tr><td>기기 내 저장 데이터</td><td>SharedPreferences, SecureStorage, Hive DB 삭제</td></tr>
+    <tr><td>Notion 데이터</td><td>사용자가 직접 Notion에서 관리</td></tr>
+</table>
+
+<hr>
+
+<h2>제8조 (이용자의 권리 및 행사방법)</h2>
+<table>
+    <tr><th>권리</th><th>행사 방법</th></tr>
+    <tr><td>데이터 삭제</td><td>앱 내 설정 > 계정 삭제</td></tr>
+    <tr><td>연결 해제</td><td>앱 내 설정 > 연결 관리 > 연결 해제</td></tr>
+    <tr><td>광고 추적 거부</td><td>iOS: 설정 > 개인정보 보호 > 추적에서 거부</td></tr>
+    <tr><td>문의</td><td>srankstat@gmail.com</td></tr>
+</table>
+
+<hr>
+
+<h2>제9조 (개인정보의 안전성 확보 조치)</h2>
+<table>
+    <tr><th>구분</th><th>조치 내용</th></tr>
+    <tr><td>기술적 조치</td><td>API 토큰 암호화 저장 (FlutterSecureStorage), 데이터 전송 암호화 (HTTPS)</td></tr>
+    <tr><td>관리적 조치</td><td>최소한의 데이터만 수집, 서버 미운영</td></tr>
+</table>
+
+<hr>
+
+<h2>제10조 (14세 미만 아동의 개인정보 처리)</h2>
+<p>MiniLev는 <strong>만 14세 이상</strong>의 이용자만 서비스를 이용할 수 있습니다.</p>
+<p>만 14세 미만 아동의 개인정보는 수집하지 않습니다.</p>
+
+<hr>
+
+<h2>제11조 (개인정보 보호책임자)</h2>
+<table>
+    <tr><th>구분</th><th>내용</th></tr>
+    <tr><td>성명</td><td>조승익</td></tr>
+    <tr><td>직위</td><td>대표</td></tr>
+    <tr><td>연락처</td><td>srankstat@gmail.com</td></tr>
+</table>
+
+<hr>
+
+<h2>제12조 (권익침해 구제방법)</h2>
+<table>
+    <tr><th>기관</th><th>연락처</th><th>웹사이트</th></tr>
+    <tr><td>개인정보분쟁조정위원회</td><td>(국번없이) 1833-6972</td><td>www.kopico.go.kr</td></tr>
+    <tr><td>개인정보침해신고센터</td><td>(국번없이) 118</td><td>privacy.kisa.or.kr</td></tr>
+    <tr><td>대검찰청 사이버수사과</td><td>(국번없이) 1301</td><td>www.spo.go.kr</td></tr>
+    <tr><td>경찰청 사이버수사국</td><td>(국번없이) 182</td><td>ecrm.cyber.go.kr</td></tr>
+</table>
+
+<hr>
+
+<h2>제13조 (개인정보처리방침의 변경)</h2>
+<p>이 개인정보처리방침은 시행일로부터 적용되며, 변경사항이 있는 경우 앱 내 공지를 통하여 고지합니다.</p>
+
+<hr>
+
+<p><strong>MiniLev</strong><br>
+<strong>시행일: 2026년 3월 23일</strong></p>
+
+</body>
+</html>
